@@ -1,0 +1,22 @@
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.csproj.AssemblyReference.cache
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.AssemblyInfo.cs
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\bin\Debug\net8.0-windows\Academy Manager 1.exe
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\bin\Debug\net8.0-windows\Academy Manager 1.deps.json
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\bin\Debug\net8.0-windows\Academy Manager 1.runtimeconfig.json
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\bin\Debug\net8.0-windows\Academy Manager 1.dll
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\bin\Debug\net8.0-windows\Academy Manager 1.pdb
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy .8BD56BCC.Up2Date
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.dll
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\refint\Academy Manager 1.dll
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.pdb
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.genruntimeconfig.cache
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\ref\Academy Manager 1.dll
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy_Manager_1.UI.ClassForm.resources
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy_Manager_1.UI.EnrollmentForm.resources
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy_Manager_1.UI.MainForm.resources
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy_Manager_1.UI.StudentForm.resources
+C:\Users\Hp\Desktop\Academy Manager\Academy Manager_1\Academy Manager 1\obj\Debug\net8.0-windows\Academy Manager 1.csproj.GenerateResource.cache
